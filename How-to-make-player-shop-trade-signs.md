@@ -8,6 +8,7 @@ On line 2, you can either request other items (\<amount> is how many of that ite
 On line 3, you can either give away other items (\<amount> is how many of that item to give away at once, \<item> is the item to give away, and \<total> is how much of that item you want to stock into the sign - you must also have that amount in your inventory) **OR** you can give away money ($\<money> is how much money you want to give away at once and \<deposit> is how much you want to deposit into the sign) **NOTE: You MUST have the \<total> number higher than the \<amount> and the \<deposit> number higher than the \<money> or the sign will be invalid!**
 ## Example
 The following example is a sign that will give away 5 dirt for the price of $1.23, with 15 dirt being saved into the sign (the number will go down as people buy the dirt - right click the sign with more dirt to restock it)
+**Note: Use /itemdb while holding the item in your hand to get aliases for it so it will fit on the sign**
 
 ![Image](https://i.imgur.com/cYbBR84.jpg?1)
 
