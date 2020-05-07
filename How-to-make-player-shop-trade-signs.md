@@ -1,5 +1,5 @@
 # Important note
-### This is not a chest shop plugin! All items are stored in the signs, not chests!
+### This is not a chest shop plugin! All items are stored in the signs, not chests! Any renamed items or items with enchantments will not be accepted!
 
 ## What to type
 ![Image](https://i.imgur.com/nxiBnY2.jpg)
