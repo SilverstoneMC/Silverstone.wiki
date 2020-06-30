@@ -1,4 +1,4 @@
-# How to create Player Shop signs
+# How to create EssentialsX Trade signs
 ### Note: This is not a chest shop plugin! All items are stored in the signs, not chests! Any renamed items or items with enchantments will not be accepted!
 
 ## What to type
