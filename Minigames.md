@@ -19,6 +19,7 @@ The goal (hiders): Do your best to not be caught and killed by the seekers. If t
 
 The goal (seekers): Try to kill every hider you can find. If there are no more hiders before the 6 minutes is up then seekers will win.
 
+Remember, **no cheating!**
 # Boat Racing
 Basically Mario Kart™ except you have little control over the direction you're driving in.
 
