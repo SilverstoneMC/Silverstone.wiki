@@ -14,4 +14,4 @@ Modifications which alter the look and feel of the in-game head-up display (HUD)
 * [Ambient Sounds 3](https://www.curseforge.com/minecraft/mc-mods/ambientsounds)
 * [Giselbaer's Durability Viewer](https://www.curseforge.com/minecraft/mc-mods/giselbaers-durability-viewer)
 
-_If you'd like to request to have a specific mod whitelisted (must comply with the allowed types of mods list), create a request here._
+_If you'd like to request to have a specific mod whitelisted (must comply with the [allowed types of mods list](https://github.com/JasonHorkles/Silverstone/wiki/Modifications#types-of-mods-we-allow)), create a request here._
