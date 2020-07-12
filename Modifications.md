@@ -7,3 +7,11 @@ Modifications which change only the look and feel of the game without modifying 
 
 ### HUDs
 Modifications which alter the look and feel of the in-game head-up display (HUD), without adding extra information which would normally be unavailable to the player. For example, HUDs adding armor and status effects, which are available to the player in their inventory screen, are permitted, while mini-maps, other player health / armor indicators, player distance / range, etc. are not.
+
+### Currently whitelisted mods
+* [Forge](http://files.minecraftforge.net/)
+* [OptiFine](https://optifine.net/downloads)
+* [Ambient Sounds 3](https://www.curseforge.com/minecraft/mc-mods/ambientsounds)
+* [Giselbaer's Durability Viewer](https://www.curseforge.com/minecraft/mc-mods/giselbaers-durability-viewer)
+
+_If you'd like to request to have a specific mod whitelisted, create a request here._
