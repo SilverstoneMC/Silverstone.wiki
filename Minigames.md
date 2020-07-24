@@ -8,7 +8,7 @@ If the ball misses and stops on any **green** or **red** carpet, retrieve the ba
 The goal: Get to the last hole and finish the game in as little strokes as possible.
 
 # Spleef
-When the game begins, you will be given a shovel, bow, and arrow. The shovel has knockback 1, the bow has punch 2, and the arrow has knockback 2.
+When the game begins, you will be given a shovel, bow, and arrow. The shovel has knockback 1, the bow has punch 2, and the arrow has knockback 1.
 
 The goal: Try and get the other players into the water at the bottom of the 5 layers of snow. The last person standing is the winner.
 
