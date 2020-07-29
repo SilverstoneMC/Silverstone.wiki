@@ -39,7 +39,7 @@ The goal (killer): Try to slow everyone down as much as possible. If the timer f
 
 ***
 
-Jungle map: 60 seconds
+Jungle map: 1 minute and 15 seconds
 
 Desert map: 45 seconds
 
