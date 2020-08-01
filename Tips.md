@@ -1,11 +1,17 @@
+### Spawners
 * Use silk touch while mining a spawner to collect it
 * Place similar spawners next to each other to stack them
 * Crouch and right click on a spawner while holding bottles to convert your XP levels into Bottles o' Enchanting
-* Right click with an empty hand on any stair, slab, or carpet to sit on it! You can disable this by using **/sittoggle**
-* To teleport to a player, type **/tpa <player>**. To teleport someone to you, do **/tpahere <player>**
+
+### Claims
 * Type **/kit claim** to get the tools needed to claim your land! Right click with the gold hoe to claim land and with the stick to see claimed land
 * Type **/trust <player>** to allow a player to build in your claim
 * Type **/trapped** if you're stuck in someone's claim
+* Type **/claimflag nomonsterspawns** to prevent monsters from living in your claim. Type **/unclaimflag nomonsterspawns** to allow them to spawn again
+
+### Miscellaneous
+* Right click with an empty hand on any stair, slab, or carpet to sit on it. You can disable this by using **/sittoggle**
+* To teleport to a player, type **/tpa <player>**. To teleport someone to you, do **/tpahere <player>**
 * Type **/disposal** to discard select items
 * Type **/tf time** to see how much flight time you have
 * Ladders use gravity, so you can use them in a similar way to sand
