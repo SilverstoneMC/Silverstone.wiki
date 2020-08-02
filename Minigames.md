@@ -44,3 +44,8 @@ Jungle map: 1 minute and 30 seconds
 Desert map: 45 seconds
 
 Nether map: TBD
+
+# Mazes
+A random maze that has no players in it will be assigned to a random player in the maze lobby. There are currently 4 different mazes (with more coming soon).
+
+The goal: Find the golden pressure plate at the end of the maze.
