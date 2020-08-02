@@ -1,34 +1,7 @@
-# Mini Golf
-Select your ball.
-
-Stand on the **black** carpet and press "q" (or whatever your Drop Item keybind is) to throw the ball towards the hole or the next checkpoint. Checkpoints are **gray** carpet.
-
-If the ball misses and stops on any **green** or **red** carpet, retrieve the ball and shoot again from the latest checkpoint. Once the ball makes it in the hole, you may continue to the next level.
-
-The goal: Get to the last hole and finish the game in as little strokes as possible.
-
-# Spleef
-When the game begins, you will be given a shovel, bow, and arrow. The the shovel has efficiency 5, the bow has punch 1, and the arrow has knockback 1.
-
-The goal: Try and get the other players into the water at the bottom of the 5 layers of snow. The last person standing is the winner.
-
-# Hide & Seek
-A random player is selected to be the seeker. Their job is to try and kill all the disguised hiders within 6 minutes. Hints will be given out whenever the timer in your hotbar reaches 0. The hiders will be disguised as one of five random blocks. The possible disguises are grass block, oak leaves, oxeye daisy, spruce leaves, and a quartz block, in order from most common to least common.
-
-The goal (hiders): Do your best to not be caught and killed by the seekers. If there are hiders remaining when the 6 minutes is up then hiders will win.
-
-The goal (seekers): Try to kill every hider you can find. If there are no more hiders before the 6 minutes is up then seekers will win.
-
-Remember, **no cheating!**
 # Boat Racing
 Basically Mario Kart™ except you have little control over the direction you're driving in.
 
 The goal: Get to the finish line first.
-
-# Flying Course
-Fly through a bunch of rings and try not to rage quit!
-
-The goal: Reach the finish area without punching your monitor.
 
 # Death Run
 A random person is selected to choose a map. Once the map is chosen, another random person is selected to be the killer.
@@ -45,7 +18,35 @@ Desert map: 45 seconds
 
 Nether map: TBD
 
+# Flying Course
+Fly through a bunch of rings and try not to rage quit!
+
+The goal: Reach the finish area without punching your monitor.
+
+# Hide & Seek
+A random player is selected to be the seeker. Their job is to try and kill all the disguised hiders within 6 minutes. Hints will be given out whenever the timer in your hotbar reaches 0. The hiders will be disguised as one of five random blocks. The possible disguises are grass block, oak leaves, oxeye daisy, spruce leaves, and a quartz block, in order from most common to least common.
+
+The goal (hiders): Do your best to not be caught and killed by the seekers. If there are hiders remaining when the 6 minutes is up then hiders will win.
+
+The goal (seekers): Try to kill every hider you can find. If there are no more hiders before the 6 minutes is up then seekers will win.
+
+Remember, **no cheating!**
+
 # Mazes
 A random maze that has no players in it will be assigned to a random player in the maze lobby. There are currently 4 different mazes (with more coming soon).
 
 The goal: Find the golden pressure plate at the end of the maze.
+
+# Mini Golf
+Select your ball.
+
+Stand on the **black** carpet and press "q" (or whatever your Drop Item keybind is) to throw the ball towards the hole or the next checkpoint. Checkpoints are **gray** carpet.
+
+If the ball misses and stops on any **green** or **red** carpet, retrieve the ball and shoot again from the latest checkpoint. Once the ball makes it in the hole, you may continue to the next level.
+
+The goal: Get to the last hole and finish the game in as little strokes as possible.
+
+# Spleef
+When the game begins, you will be given a shovel, bow, and arrow. The the shovel has efficiency 5, the bow has punch 1, and the arrow has knockback 1.
+
+The goal: Try and get the other players into the water at the bottom of the 5 layers of snow. The last person standing is the winner.
