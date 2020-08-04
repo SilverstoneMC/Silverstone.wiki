@@ -33,7 +33,7 @@ The goal (seekers): Try to kill every hider you can find. If there are no more h
 Remember, **no cheating!**
 
 # Mazes
-A random maze that has no players in it will be assigned to a random player in the maze lobby. There are currently 4 different mazes (with more coming soon).
+A random maze that has no players in it will be assigned to a random player in the maze lobby. There are currently 8 different mazes (possibly more coming soon).
 
 The goal: Find the golden pressure plate at the end of the maze.
 
