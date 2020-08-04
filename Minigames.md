@@ -46,6 +46,11 @@ If the ball misses and stops on any **green** or **red** carpet, retrieve the ba
 
 The goal: Get to the last hole and finish the game in as little strokes as possible.
 
+# Parkour
+Jump! (More maps planned)
+
+The goal: Get to the end without rage quitting.
+
 # Spleef
 When the game begins, you will be given a shovel, bow, and arrow. The the shovel has efficiency 5, the bow has punch 1, and the arrow has knockback 1.
 
