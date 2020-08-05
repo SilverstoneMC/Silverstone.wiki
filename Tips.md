@@ -19,3 +19,4 @@
 * Hold crouch while breaking a tree with an iron axe (or better) to make the tree topple
 * Type **/sethome [home_name]** to keep your location
 * Need to turn on collision? Type **/enablecollision** to temporarily enable it
+* Type **/vm toggle** to turn off vein miner
