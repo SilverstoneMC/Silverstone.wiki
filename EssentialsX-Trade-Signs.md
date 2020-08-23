@@ -21,4 +21,4 @@ Once you exit the sign, it should look something like this:
 
 ![Image](https://i.imgur.com/0MgmOcj.jpg)
 
-The `:0` on line 2 means nobody has bought anything from the sign yet. It will go up as people make purchases from the sign, signifying how much money is currently stored in it. Right click it with an empty hand to collect your earnings. It also works the same when requesting items instead of money.
+The `:0` on line 2 in this example means nobody has bought anything from the sign yet. It will go up as people make purchases from the sign, signifying how much money is currently stored in it. Right click it with an empty hand to collect your earnings. It also works the same when requesting items instead of money.
