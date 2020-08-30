@@ -13,5 +13,6 @@ Modifications which alter the look and feel of the in-game head-up display (HUD)
 * [OptiFine](https://optifine.net/downloads)
 * [Ambient Sounds 3](https://www.curseforge.com/minecraft/mc-mods/ambientsounds)
 * [Giselbaer's Durability Viewer](https://www.curseforge.com/minecraft/mc-mods/giselbaers-durability-viewer)
+* [Vivecraft](http://www.vivecraft.org/)
 
 _If you'd like to request to have a specific mod whitelisted (must comply with the [allowed types of mods list](https://github.com/JasonHorkles/Silverstone/wiki/Modifications#types-of-mods-we-allow)), create a request [here](https://github.com/JasonHorkles/Silverstone/issues/new/choose)._
