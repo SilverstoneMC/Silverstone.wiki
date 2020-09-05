@@ -52,6 +52,7 @@ Jump! (More maps planned)
 The goal: Get to the end without rage quitting.
 
 # Spleef
-When the game begins, you will be given a shovel, bow, and arrow. The the shovel has efficiency 5, the bow has punch 1, and the arrow has knockback 1.
+When the game begins, you will be given a shovel, bow, and some arrows. The the shovel has efficiency 5, the bow has punch 1, and the arrows have knockback 1.
+You will receive 9 arrows per layer, with 1 layer for each person (max 5 layers). You can override this by choosing **FORCE 5 LAYERS** instead of **START DEFAULT**.
 
-The goal: Try and get the other players into the water at the bottom of the 5 layers of snow. The last person standing is the winner.
+The goal: Try and get the other players into the water at the bottom of the layers of snow. The last person standing is the winner.
