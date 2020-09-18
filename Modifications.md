@@ -10,6 +10,7 @@ Modifications which alter the look and feel of the in-game head-up display (HUD)
 
 ## Currently whitelisted mods
 * [Ambient Sounds 3](https://www.curseforge.com/minecraft/mc-mods/ambientsounds)
+* [Fabric](https://fabricmc.net/use/)
 * [Forge](http://files.minecraftforge.net/)
 * [Giselbaer's Durability Viewer](https://www.curseforge.com/minecraft/mc-mods/giselbaers-durability-viewer)
 * [OptiFine](https://optifine.net/downloads)
