@@ -21,3 +21,4 @@
 * Need to turn on collision? Type **/enablecollision** to temporarily enable it
 * Type **/vm toggle** to turn off vein miner
 * Fire ticking is off, so fire will not spread nor be put out by itself
+* Type **/dragon** to see whether or not the Ender Dragon is still alive
