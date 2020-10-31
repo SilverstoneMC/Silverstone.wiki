@@ -22,3 +22,4 @@
 * Type **/vm toggle** to turn off vein miner
 * Fire ticking is off, so fire will not spread nor be put out by itself
 * Type **/dragon** to see whether or not the Ender Dragon is still alive
+* Type **/map** to get a map link of the plot worlds
