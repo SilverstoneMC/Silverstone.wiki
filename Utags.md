@@ -1,0 +1,31 @@
+& - §
+
+ab - Tells people to get rid of the AntiBuild module
+
+breakdown - Provides link to essx breakdown page for more detail
+
+comment - Provides link to explain what a comment is in YAML
+
+displayname - Explains why people may be getting double prefixes/suffixes
+
+edonate - Donate links for essx
+
+epapi - Provides link to chatinjector
+
+etlrgb - Explain how to use RGB in locale files
+
+etrade - Provides link to the [trade sign wiki](https://github.com/JasonHorkles/Silverstone/wiki/EssentialsX-Trade-Signs)
+
+eupdate - Explains how to update essx
+
+eversions - Provides list of supported essx versions and stuff
+
+json - Validate JSON
+
+lucky - For those that can't properly spell LuckPerms
+
+nojoin - If join messages aren't working
+
+optimize - Optimize server link
+
+paste - If hastebin isn't working
