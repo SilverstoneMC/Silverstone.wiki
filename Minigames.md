@@ -70,7 +70,7 @@ Hit the other player off the edge of the map! If nobody has died after 1 minute 
 **The goal:** Be the last person standing.
 
 # Spleef
-When the game begins, you will be given a shovel, bow, and some arrows. The the shovel has efficiency 5, the bow has punch 1, and the arrows have knockback 1.
+When the game begins, you will be given a shovel, bow, and some arrows. The the shovel has efficiency V, the bow has punch I, and the arrows have knockback I.
 You will receive 9 arrows per layer, with 1 layer for each person (max 5 layers). You can override this by choosing **FORCE 5 LAYERS** instead of **START DEFAULT**.
 
 **The goal:** Try and get the other players into the water at the bottom of the layers of snow. The last person standing is the winner.
