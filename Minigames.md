@@ -6,7 +6,7 @@ Basically Mario Kart™ except you have little control over the direction you're
 # Death Run
 A random person is selected to choose a map. Once the map is chosen, another random person is selected to be the killer.
 
-**The goal (runners):** Race to be the first person to reach the finish line. Be careful of the killer as they have multiple ways to slow you down!
+**The goal (runners):** Race to be the first person to reach the finish line. Be wary of the killer as they have multiple ways to slow you down!
 
 **The goal (killer):** Try to slow everyone down as much as possible. If the timer finishes before anyone makes it to the end, you win!
 
