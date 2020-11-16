@@ -65,7 +65,7 @@ Kill the other player with your fist!
 
 **The goal:** *Undecided*
 ## Sumo
-Hit the other player off the edge of the map!
+Hit the other player off the edge of the map! If nobody has died after 1 minute and 30 seconds, you will get Knockback Sticks (knockback I). If everyone is still alive after an additional 1 minute and 30 seconds, you will get Knockback Rods (knockback II).
 
 **The goal:** Be the last person standing.
 
