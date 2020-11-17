@@ -23,3 +23,4 @@
 * Fire ticking is off, so fire will not spread nor be put out by itself
 * Type **/dragon** to see whether or not the Ender Dragon is still alive
 * Type **/map** to get a map link of the plot worlds
+* Type **/realname <nickname>** to see a player's real username
