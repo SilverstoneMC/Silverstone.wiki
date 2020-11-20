@@ -16,7 +16,7 @@ Desert map: 45 seconds
 
 Jungle map: 1 minute and 30 seconds
 
-Nether map: 2 minutes and 30 seconds
+Nether map: 2 minutes
 
 # Flying Course
 Fly through a bunch of rings and try not to rage quit!
