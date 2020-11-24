@@ -1,5 +1,5 @@
 # Boat Racing
-Basically Mario Kart™ except you have little control over the direction you're driving in.
+Basically Mario Kart™ except you have little control over the direction you're driving in. Will select 1 out of 3 maps randomly.
 
 **The goal:** Get to the finish line first.
 
