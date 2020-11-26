@@ -57,9 +57,9 @@ Kill the other player with your fist!
 
 **The goal:** Be the last person standing.
 ## FFA
-*Unreleased*
+Kill the other players with your fist!
 
-**The goal:** *Undecided*
+**The goal:** Don't die.
 ## KitPvP
 *Unreleased*
 
