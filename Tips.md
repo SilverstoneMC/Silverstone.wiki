@@ -22,6 +22,7 @@
 * Ladders use gravity, so you can use them in a similar way to sand
 * Hold crouch while mining an ore to quickly mine the whole vein
 * Hold crouch while breaking a tree with an iron axe (or better) to make the tree topple
+* Hold crouch and right click on a player to quickly request to trade with them
 * Fire ticking is off, so fire will not spread nor be put out by itself
 
 ### Miscellaneous Commands
