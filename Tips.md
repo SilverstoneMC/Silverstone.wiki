@@ -17,17 +17,19 @@
 * Type **/msgtoggle** to toggle private messages
 * Type **/trade toggle** to toggle trade requests
 
-### Miscellaneous
+### Miscellaneous Info
 * Right click with an empty hand on any stair, slab, or carpet to sit on it
-* To teleport to a player, type **/tpa <player>**. To teleport someone to you, do **/tpahere <player>**
-* Type **/disposal** to discard select items
-* Type **/tf time** to see how much flight time you have
 * Ladders use gravity, so you can use them in a similar way to sand
 * Hold crouch while mining an ore to quickly mine the whole vein
 * Hold crouch while breaking a tree with an iron axe (or better) to make the tree topple
-* Type **/sethome [home_name]** to keep your location
-* Need to turn on collision? Type **/enablecollision** to temporarily enable it
 * Fire ticking is off, so fire will not spread nor be put out by itself
+
+### Miscellaneous Commands
+* To teleport to a player, type **/tpa <player>**. To teleport someone to you, do **/tpahere <player>**
+* Need to turn on collision? Type **/enablecollision** to temporarily enable it
+* Type **/disposal** to discard select items
+* Type **/tf time** to see how much flight time you have
+* Type **/sethome [home_name]** to keep your location
 * Type **/dragon** to see whether or not the Ender Dragon is still alive
 * Type **/map** to get a map link of the plot worlds
 * Type **/realname <nickname>** to see a player's real username
