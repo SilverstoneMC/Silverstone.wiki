@@ -9,8 +9,16 @@
 * Type **/trapped** if you're stuck in someone's claim
 * Type **/claimflag nomonsterspawns** to prevent monsters from living in your claim. Type **/unclaimflag nomonsterspawns** to allow them to spawn again
 
+### Toggles
+* Type **/vm toggle** to toggle vein miner
+* Type **/sittoggle** to toggle sitting on stairs/slabs/carpet when clicked
+* Type **/tptoggle** to toggle teleport requests
+* Type **/paytoggle** to toggle payments
+* Type **/msgtoggle** to toggle private messages
+* Type **/trade toggle** to toggle trade requests
+
 ### Miscellaneous
-* Right click with an empty hand on any stair, slab, or carpet to sit on it. You can disable this by using **/sittoggle**
+* Right click with an empty hand on any stair, slab, or carpet to sit on it
 * To teleport to a player, type **/tpa <player>**. To teleport someone to you, do **/tpahere <player>**
 * Type **/disposal** to discard select items
 * Type **/tf time** to see how much flight time you have
@@ -19,8 +27,9 @@
 * Hold crouch while breaking a tree with an iron axe (or better) to make the tree topple
 * Type **/sethome [home_name]** to keep your location
 * Need to turn on collision? Type **/enablecollision** to temporarily enable it
-* Type **/vm toggle** to turn off vein miner
 * Fire ticking is off, so fire will not spread nor be put out by itself
 * Type **/dragon** to see whether or not the Ender Dragon is still alive
 * Type **/map** to get a map link of the plot worlds
 * Type **/realname <nickname>** to see a player's real username
+* Type **/trade <player>** to request to trade with a player
+* Type **/ignore add <player>** ignore a player (staff excluded)
