@@ -16,6 +16,7 @@
 * Type **/paytoggle** to toggle payments
 * Type **/msgtoggle** to toggle private messages
 * Type **/trade toggle** to toggle trade requests
+* Type **/togglemusic** to toggle music playing automatically in certain areas
 
 ### Miscellaneous Info
 * Right click with an empty hand on any stair, slab, or carpet to sit on it
