@@ -25,6 +25,7 @@
 * Hold crouch while breaking a tree with an iron axe (or better) to make the tree topple
 * Hold crouch and right click on a player to quickly request to trade with them
 * Fire ticking is off, so fire will not spread nor be put out by itself
+* Purchase a Sell Stick from the shop to be able to quickly sell the contents of containers
 
 ### Miscellaneous Commands
 * To teleport to a player, type **/tpa <player>**. To teleport someone to you, do **/tpahere <player>**
