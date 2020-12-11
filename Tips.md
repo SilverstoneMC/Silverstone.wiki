@@ -26,6 +26,7 @@
 * Hold crouch and right click on a player to quickly request to trade with them
 * Fire ticking is off, so fire will not spread nor be put out by itself
 * Purchase a Sell Stick from the shop to be able to quickly sell the contents of containers
+* See the common entity removal list at [this link](https://github.com/JasonHorkles/Silverstone/wiki/Common-Entity-List)
 
 ### Miscellaneous Commands
 * To teleport to a player, type **/tpa <player>**. To teleport someone to you, do **/tpahere <player>**
