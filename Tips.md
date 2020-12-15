@@ -4,7 +4,7 @@
 * Crouch and right click on a spawner while holding bottles to convert your XP levels into Bottles o' Enchanting
 
 ### Claims
-* Type **/kit claim** to get the tools needed to claim your land! Right click with the gold hoe to claim land and with the stick to see claimed land
+* Type **/kit claim** to get the tools needed to claim your land! Right click with the stone hoe to claim land and with the wooden shovel to see claimed land
 * Type **/trust <player>** to allow a player to build in your claim
 * Type **/trapped** if you're stuck in someone's claim
 * Type **/claimflag nomonsterspawns** to prevent monsters from living in your claim. Type **/unclaimflag nomonsterspawns** to allow them to spawn again
