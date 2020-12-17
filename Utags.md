@@ -28,4 +28,8 @@ nojoin - If join messages aren't working
 
 optimize - Optimize server link
 
-paste - If hastebin isn't working
+paste - If Hastebin isn't working
+
+?paste - If Bytebin isn't working
+
+??paste - If Paste isn't working
