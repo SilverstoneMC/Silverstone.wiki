@@ -8,7 +8,7 @@ A random person is selected to choose a map. Once the map is chosen, another ran
 
 **The goal (runners):** Race to be the first person to reach the finish line. Be wary of the killer as they have multiple ways to slow you down!
 
-**The goal (killer):** Try to slow everyone down as much as possible. If the timer finishes before anyone makes it to the end, you win!
+**The goal (killer):** Try to slow everyone down as much as possible. Killing players will give you a temporary speed boost. If the timer finishes before anyone makes it to the end, you win!
 
 ***
 
