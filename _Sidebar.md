@@ -1,7 +1,7 @@
 ## Silverstone
 [**Creating an Issue**](https://github.com/JasonHorkles/Silverstone/wiki)
 
-[**How to Play**](https://github.com/JasonHorkles/Silverstone/wiki/Minigames)
+[**How to Play - Minigames**](https://github.com/JasonHorkles/Silverstone/wiki/Minigames)
 
 [**Tips**](https://github.com/JasonHorkles/Silverstone/wiki/Tips)
 
