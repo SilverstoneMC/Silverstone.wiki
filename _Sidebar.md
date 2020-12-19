@@ -1,4 +1,4 @@
-# Silverstone
+## Silverstone
 [**Creating an Issue**](https://github.com/JasonHorkles/Silverstone/wiki)
 
 [**How to Play**](https://github.com/JasonHorkles/Silverstone/wiki/Minigames)
@@ -8,10 +8,10 @@
 [**Client Modifications**](https://github.com/JasonHorkles/Silverstone/wiki/Modifications)
 
 
-# M.O.S.S.
+## M.O.S.S.
 [**Jason's Utags**](https://github.com/JasonHorkles/Silverstone/wiki/Utags)
 
 
-# EssentialsX
+## EssentialsX
 [**Trade Signs (Detailed Wiki)**](https://github.com/JasonHorkles/Silverstone/wiki/EssentialsX-Trade-Signs)
 
