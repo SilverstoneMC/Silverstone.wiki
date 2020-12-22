@@ -25,6 +25,7 @@ Fly through a bunch of rings and try not to rage quit!
 
 # Hide & Seek
 [UNDER CONSTRUCTION]
+
 A random player is selected to be the seeker. Their job is to try and kill all the disguised hiders within 6 minutes. Hints will be given out whenever the timer in your hotbar reaches 0. The hiders will be disguised as one of five random blocks. The possible disguises are grass block, oak leaves, oxeye daisy, spruce leaves, and a quartz block, in order from most common to least common.
 
 **The goal (hiders):** Do your best to not be caught and killed by the seekers. If there are hiders remaining when the 6 minutes is up then hiders will win.
