@@ -59,7 +59,7 @@ Kill the other player with your fist!
 
 **The goal:** Be the last person standing.
 ## FFA
-Kill the other players with your fist!
+Kill the other players with your fist! Killing other players will result in you being healed.
 
 **The goal:** Don't die.
 ## KitPvP
