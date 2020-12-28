@@ -24,13 +24,11 @@ Fly through a bunch of rings and try not to rage quit!
 **The goal:** Reach the finish area without punching your monitor.
 
 # Hide & Seek
-[UNDER CONSTRUCTION]
+A random player is selected to be the seeker. An additional seeker will be selected if there are 5 or more players, and a third seeker will be chosen if there are 7 or more players. The seeker's job is to try and kill all the disguised hiders within 10 minutes. Hints will be given out whenever the timer in your hotbar reaches 0. Each hider will be disguised as one of seven random blocks. The possible disguises are `Grass Block`, `Stone`, `Dark Prismarine`, `Spruce Leaves`, `Oak Leaves`, `Poppy`, and `Cornflower`, in no particular order. The amount of remaining hiders correspond to the block(s) displayed in your hotbar. Hiders may use taunts to play sounds and effects at their location once every 15 seconds. Using a taunt currently provides no benefit to the hider and is purely optional.
 
-A random player is selected to be the seeker. Their job is to try and kill all the disguised hiders within 6 minutes. Hints will be given out whenever the timer in your hotbar reaches 0. The hiders will be disguised as one of five random blocks. The possible disguises are grass block, oak leaves, oxeye daisy, spruce leaves, and a quartz block, in order from most common to least common.
+**The goal (hiders):** Do your best to not be caught and killed by the seekers. If there are hiders remaining when the 10 minutes is up, the hiders will win.
 
-**The goal (hiders):** Do your best to not be caught and killed by the seekers. If there are hiders remaining when the 6 minutes is up then hiders will win.
-
-**The goal (seekers):** Try to kill every hider you can find. If there are no more hiders before the 6 minutes is up then seekers will win.
+**The goal (seekers):** Try to kill every hider you can find. If there are no more hiders before the 10 minutes is up, the seekers will win.
 
 Remember, **no cheating!**
 
