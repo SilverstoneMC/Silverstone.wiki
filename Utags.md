@@ -8,6 +8,8 @@ comment - Provides link to explain what a comment is in YAML
 
 displayname - Explains why people may be getting double prefixes/suffixes
 
+editor - Link to LuckPerms web editor demo
+
 edonate - Donate links for essx
 
 epapi - Provides link to chatinjector
