@@ -26,6 +26,8 @@ json - Validate JSON
 
 lucky - For those that can't properly spell LuckPerms
 
+migrate - LuckPerms migration wiki
+
 nojoin - If join messages aren't working
 
 optimize - Optimize server link
