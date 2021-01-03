@@ -24,7 +24,11 @@ Fly through a bunch of rings and try not to rage quit!
 **The goal:** Reach the finish area without punching your monitor.
 
 # Hide & Seek
-A random player is selected to be the seeker. An additional seeker will be selected if there are 5 or more players, and a third seeker will be chosen if there are 7 or more players. The seeker's job is to try and kill all the disguised hiders within 10 minutes. Hints will be given out whenever the timer in your hotbar reaches 0. Each hider will be disguised as one of seven random blocks. The possible disguises are `Grass Block`, `Stone`, `Dark Prismarine`, `Spruce Leaves`, `Oak Leaves`, `Poppy`, and `Cornflower`, in no particular order. The amount of remaining hiders correspond to the block(s) displayed in your hotbar. Hiders may use taunts to play sounds and effects at their location once every 15 seconds. Using a taunt currently provides no benefit to the hider and is purely optional.
+A random player is selected to be the seeker. An additional seeker will be selected if there are 5 or more players, and a third seeker will be chosen if there are 7 or more players. The seeker's job is to try and kill all the disguised hiders within 10 minutes. Hints will be given out whenever the timer in your hotbar reaches 0.
+
+Each hider will be disguised as one of seven random blocks. The possible disguises are `Grass Block`, `Stone`, `Dark Prismarine`, `Spruce Leaves`, `Oak Leaves`, `Poppy`, and `Cornflower`, in no particular order. The amount of remaining hiders correspond to the block(s) displayed in your hotbar.
+
+Hiders may use taunts to play sounds and effects at their location once every 15 seconds. Each taunt will provide a different number of Taunt Points. The number of bells in a hider's hotbar corresponds to the amount of Taunt Points they currently have, with a maximum display limit of 125 (there is no internal Taunt Point limit, however). Once a hider reaches 60 or more Taunt Points, they can choose to spend them to play a random taunt at a random hider's location (this can include the player themself).
 
 **The goal (hiders):** Do your best to not be caught and killed by the seekers. If there are hiders remaining when the 10 minutes is up, the hiders will win.
 
