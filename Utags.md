@@ -18,7 +18,7 @@ epapi - Provides link to chatinjector
 
 etlrgb - Explain how to use RGB in locale files
 
-etrade - Provides link to the [trade sign wiki](https://github.com/JasonHorkles/Silverstone/wiki/EssentialsX-Trade-Signs)
+etrade - Provides link to the [trade sign wiki](https://github.com/JasonHorkles/Silverstone/wiki/How-to-create-EssentialsX-trade-signs)
 
 eupdate - Explains how to update essx
 
