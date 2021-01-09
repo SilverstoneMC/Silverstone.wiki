@@ -15,3 +15,4 @@
 ## EssentialsX
 [**Trade Signs (Detailed Wiki)**](https://github.com/JasonHorkles/Silverstone/wiki/How-to-create-EssentialsX-trade-signs)
 
+[**Home Limits (Simplified)**](https://github.com/JasonHorkles/Silverstone/wiki/How-to-set-EssentialsX-home-limits)
