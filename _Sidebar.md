@@ -13,5 +13,5 @@
 
 
 ## EssentialsX
-[**Trade Signs (Detailed Wiki)**](https://github.com/JasonHorkles/Silverstone/wiki/EssentialsX-Trade-Signs)
+[**Trade Signs (Detailed Wiki)**](https://github.com/JasonHorkles/Silverstone/wiki/How-to-create-EssentialsX-trade-signs)
 
