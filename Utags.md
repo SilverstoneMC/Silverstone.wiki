@@ -12,6 +12,8 @@ editor - Link to LuckPerms web editor demo
 
 edonate - Donate links for essx
 
+ehome - Provides link to the [home limit wiki](https://github.com/JasonHorkles/Silverstone/wiki/How-to-set-EssentialsX-home-limits)
+
 epapi - Provides link to chatinjector
 
 etlrgb - Explain how to use RGB in locale files
