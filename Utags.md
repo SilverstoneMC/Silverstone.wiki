@@ -8,6 +8,8 @@ comment - Provides link to explain what a comment is in YAML
 
 displayname - Explains why people may be getting double prefixes/suffixes
 
+dw - When someone says something "didn't work"
+
 editor - Link to LuckPerms web editor demo
 
 edonate - Donate links for essx
