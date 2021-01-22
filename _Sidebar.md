@@ -7,6 +7,8 @@
 
 [**Client Modifications**](https://github.com/JasonHorkles/Silverstone/wiki/Modifications)
 
+[**Death Messages**](https://github.com/JasonHorkles/Silverstone/wiki/Death-Messages)
+
 
 ## M.O.S.S.
 [**Jason's Utags**](https://github.com/JasonHorkles/Silverstone/wiki/Utags)
