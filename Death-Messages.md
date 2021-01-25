@@ -31,10 +31,6 @@
 "&7" + name + "&c went swimming in lava",
 "&7" + name + "&c got too close to lava"
 
-// Starved
-"&7" + name + "&c starved themselves",
-"&7" + name + "&c ran out of food"
-
 // Exploded
 "&7" + name + "&c exploded",
 "&7" + name + "&c went kaboom",
