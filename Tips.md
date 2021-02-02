@@ -7,7 +7,7 @@
 * Type **/kit claim** to get the tools needed to claim your land! Right click with the stone hoe to claim land and with the wooden shovel to see claimed land
 * Type **/trust <player>** to allow a player to build in your claim
 * Type **/trapped** if you're stuck in someone's claim
-* Type **/claimflag nomonsterspawns** to prevent monsters from living in your claim. Type **/unclaimflag nomonsterspawns** to allow them to spawn again
+* Type **/gpflags setclaimflag nomonsterspawns** to prevent monsters from spawning in your claim (ignores spawners)
 
 ### Toggles
 * Type **/vm toggle** to toggle vein miner
