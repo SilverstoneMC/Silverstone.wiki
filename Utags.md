@@ -28,6 +28,8 @@ eupdate - Explains how to update essx
 
 eversions - Provides list of supported essx versions and stuff
 
+intellij - Download link to the superior IDE
+
 json - Validate JSON
 
 migrate - LuckPerms migration wiki
