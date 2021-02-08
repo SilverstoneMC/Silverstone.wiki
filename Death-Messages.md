@@ -46,6 +46,11 @@
 "&7" + name + "&c was killed by needles"
 
 // Other
+"&7" + name + "&c has joined the dead thanks to &7" + killer,
+"&7" + name + "&c was brutally killed by &7" + killer,
+"&7" + name + "&c failed to live because of &7" + killer,
+"&7" + name + "&c was murdered by &7" + killer
+
 "&7" + name + "&c has joined the dead",
 "&cOop, &7" + name + "&c died",
 "&7" + name + "&c was brutally killed",
