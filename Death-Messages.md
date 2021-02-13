@@ -45,6 +45,11 @@
 "&7" + name + "&c was poked to death",
 "&7" + name + "&c was killed by needles"
 
+// Magma block
+"&7" + name + "'s &cfeet were singed",
+"&7" + name + "&c burned their feet",
+"&7" + name + "&c charred their toes"
+
 // Other
 "&7" + name + "&c has joined the dead thanks to &7" + killer,
 "&7" + name + "&c was brutally killed by &7" + killer,
