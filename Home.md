@@ -11,7 +11,7 @@
 
 5. Click **Get started** on the issue template you'd like to use
 
-6. Replace the bold text in the title with what it says. Do **NOT** remove the non-bolded text such as [SUGGESTION], [BUG], etc. **Keep your titles short! Any descriptive content should be written inside the issue itself!**
+6. Make a title if one isn't created for you, but keep it short! Any descriptive content should be written inside the issue itself.
 
 7. Fill out the template carefully and provide as much info as possible. If there is nothing inside the text box already, then you may freely fill it out without being required to provide additional information.
 
