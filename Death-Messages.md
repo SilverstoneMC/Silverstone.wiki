@@ -29,7 +29,8 @@
 
 // Burned (lava)
 "&7" + name + "&c went swimming in lava",
-"&7" + name + "&c got too close to lava"
+"&7" + name + "&c got too close to lava",
+"&7" + name + "&c burned in their hot tub"
 
 // Exploded
 "&7" + name + "&c exploded",
