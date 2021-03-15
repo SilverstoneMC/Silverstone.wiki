@@ -32,6 +32,8 @@ intellij - Download link to the superior IDE
 
 json - Validate JSON
 
+lpb - Provides link to the LuckPerms Bungee wiki explaining that you also need the bukkit plugins
+
 migrate - LuckPerms migration wiki
 
 nojoin - If join messages aren't working
