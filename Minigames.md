@@ -65,7 +65,7 @@ Kill the other players with your fist! Killing other players will result in you 
 
 **The goal:** Don't die.
 ## KitPvP
-*Unreleased*
+Kill the other players with your kit! Killing other players will result in you being healed.
 
 **The goal:** *Undecided*
 ## Sumo
