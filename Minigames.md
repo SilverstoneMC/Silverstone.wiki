@@ -78,3 +78,8 @@ When the game begins, you will be given a shovel, bow, and some arrows. The the 
 You will receive 9 arrows per layer, with 1 layer for each person (max 5 layers). You can override this by choosing **FORCE 5 LAYERS** instead of **START DEFAULT**.
 
 **The goal:** Try and get the other players into the water at the bottom of the layers of snow. The last person standing is the winner.
+
+# TNT Run
+You will start with 5 double jumps. Click with the feather in hand to consume a double jump.
+
+**The goal:** Try to get the other players out by making them drop through the bottom layer.
