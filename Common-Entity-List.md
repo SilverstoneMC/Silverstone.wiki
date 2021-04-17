@@ -1,4 +1,4 @@
-The following entities will be removed every 15 minutes if unnamed:
+The following entities will be removed every 15 minutes if unnamed and in groups of 5 or more:
   - ZOMBIE
   - SKELETON
   - CREEPER
