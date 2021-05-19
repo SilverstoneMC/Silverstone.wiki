@@ -1,3 +1,5 @@
+& - §
+
 ab - Tells people to get rid of the AntiBuild module
 
 ac - Explains why the LuckPerms tab/autocomplete isn't showing some permissions
