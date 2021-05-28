@@ -39,3 +39,5 @@ migrate - LuckPerms migration wiki
 nojoin - If join messages aren't working
 
 optimize - Optimize server link
+
+uuid - Provides link explaining why there's UUID spam in console from essx
