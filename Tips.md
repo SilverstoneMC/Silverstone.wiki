@@ -29,8 +29,9 @@
 * See the common entity removal list at [this link](https://github.com/JasonHorkles/Silverstone/wiki/Common-Entity-List)
 
 ### Miscellaneous Commands
-* To teleport to a player, type **/tpa <player>**. To teleport someone to you, do **/tpahere <player>**
-* Need to turn on collision? Type **/enablecollision** to temporarily enable it
+* **/tpa <player>** - Request to teleport to a player
+* **/tpahere <player>** - Request that a player teleports to you
+* **/enablecollision** - Temporarily enable collision
 * **/disposal** - Discard select items
 * **/tf time** - See how much flight time you have
 * **/sethome [home_name]** - Keep your location
