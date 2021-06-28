@@ -4,19 +4,19 @@
 * Crouch and right click on a spawner while holding bottles to convert your XP levels into Bottles o' Enchanting
 
 ### Claims
-* Type **/kit claim** to get the tools needed to claim your land! Right click with the stone hoe to claim land and with the wooden shovel to see claimed land
-* Type **/trust <player>** to allow a player to build in your claim
-* Type **/trapped** if you're stuck in someone's claim
-* Type **/gpflags setclaimflag AllowPvP** to allow PvP in your claim
+* **/kit claim** - Get the tools needed to claim your land! Right click with the stone hoe to claim land and with the wooden shovel to see claimed land
+* **/trust <player>** - Allow a player to build in your claim
+* **/trapped** - If you're stuck in someone's claim
+* **/gpflags setclaimflag AllowPvP** - Allow PvP in your claim
 
 ### Toggles
-* Type **/vm toggle** to toggle vein miner
-* Type **/sittoggle** to toggle sitting on stairs/slabs/carpet when clicked
-* Type **/tptoggle** to toggle teleport requests
-* Type **/paytoggle** to toggle payments
-* Type **/msgtoggle** to toggle private messages
-* Type **/trade toggle** to toggle trade requests
-* Type **/togglemusic** to toggle music playing automatically in certain areas
+* **/vm toggle** - Toggle vein miner
+* **/sittoggle** - Toggle sitting on stairs/slabs/carpet when clicked
+* **/tptoggle** - Toggle teleport requests
+* **/paytoggle** - Toggle payments
+* **/msgtoggle** - Toggle private messages
+* **/trade toggle** - Toggle trade requests
+* **/togglemusic** - Toggle music playing automatically in certain areas
 
 ### Miscellaneous Info
 * Right click with an empty hand on any stair, slab, or carpet to sit on it
@@ -31,11 +31,11 @@
 ### Miscellaneous Commands
 * To teleport to a player, type **/tpa <player>**. To teleport someone to you, do **/tpahere <player>**
 * Need to turn on collision? Type **/enablecollision** to temporarily enable it
-* Type **/disposal** to discard select items
-* Type **/tf time** to see how much flight time you have
-* Type **/sethome [home_name]** to keep your location
-* Type **/dragon** to see whether or not the Ender Dragon is still alive
-* Type **/map** to get a map link of the plot worlds
-* Type **/realname <nickname>** to see a player's real username
-* Type **/trade <player>** to request to trade with a player
-* Type **/ignore add <player>** ignore a player (staff excluded)
+* **/disposal** - Discard select items
+* **/tf time** - See how much flight time you have
+* **/sethome [home_name]** - Keep your location
+* **/dragon** - See whether or not the Ender Dragon is still alive
+* **/map** - Get a map link of the plot worlds
+* **/realname <nickname>** - See a player's real username
+* **/trade <player>** - Request to trade with a player
+* **/ignore add <player>** - Ignore a player (staff excluded)
