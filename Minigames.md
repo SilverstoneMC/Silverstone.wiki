@@ -19,7 +19,7 @@ Jungle map: 1 minute and 30 seconds
 Nether map: 2 minutes
 
 # Flying Course
-Fly through a bunch of rings and try not to rage quit!
+Fly through the rings in the correct order without touching anything! The arrows on the ground are boost pads.
 
 **The goal:** Reach the finish area without punching your monitor.
 
