@@ -40,3 +40,4 @@
 * **/realname <nickname>** - See a player's real username
 * **/trade <player>** - Request to trade with a player
 * **/ignore add <player>** - Ignore a player (staff excluded)
+* **/fixlight** - Fix the lighting in nearby chunks
