@@ -2,6 +2,7 @@ The following entities will be removed every 15 minutes if unnamed and in groups
 ```yaml
   survival:
     entities:
+      - ARMOR_STAND
       - BEE
       - BLAZE
       - CAVE_SPIDER
@@ -9,6 +10,7 @@ The following entities will be removed every 15 minutes if unnamed and in groups
       - COW
       - CREEPER
       - ENDERMAN
+      - FALLING_BLOCK
       - GUARDIAN
       - PIG
       - SHEEP
@@ -18,50 +20,40 @@ The following entities will be removed every 15 minutes if unnamed and in groups
       - SQUID
       - WOLF
       - ZOMBIE
-    spawn-reason:
-      enabled: true
-      reasons:
-        - SPAWNER
-        - SPAWNER_EGG
   survival_nether:
     entities:
+      - ARMOR_STAND
       - CAVE_SPIDER
       - CHICKEN
       - COW
       - CREEPER
       - ENDERMAN
+      - FALLING_BLOCK
       - PIG
       - SHEEP
       - SKELETON
       - ZOMBIE
       - ZOMBIFIED_PIGLIN
-    spawn-reason:
-      enabled: true
-      reasons:
-        - SPAWNER
-        - SPAWNER_EGG
   survival_the_end:
     entities:
+      - ARMOR_STAND
       - CAVE_SPIDER
       - CHICKEN
       - COW
       - CREEPER
       - ENDERMAN
+      - FALLING_BLOCK
       - PIG
       - SHEEP
       - SKELETON
       - ZOMBIE
-    spawn-reason:
-      enabled: true
-      reasons:
-        - SPAWNER
-        - SPAWNER_EGG
   plot:
     entities:
       - ARMOR_STAND
       - ARROW
       - BOAT
       - DROPPED_ITEM
+      - FALLING_BLOCK
       - MINECART
       - MINECART_CHEST
       - MINECART_FURNACE
