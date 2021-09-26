@@ -27,6 +27,7 @@
 * Fire ticking is off, so fire will not spread nor be put out by itself
 * Purchase a Sell Stick from the shop to be able to quickly sell the contents of containers
 * See the common entity removal list at [this link](https://github.com/JasonHorkles/Silverstone/wiki/Common-Entity-List)
+* Cave Spiders, Creepers, Skeletons, Spiders, and Zombies will have a harder time seeing you while sneaking
 
 ### Miscellaneous Commands
 * **/tpa <player>** - Request to teleport to a player
