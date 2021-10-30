@@ -37,7 +37,6 @@
 * **/tf time** - See how much flight time you have
 * **/sethome [home_name]** - Keep your location
 * **/dragon** - See whether or not the Ender Dragon is still alive
-* **/map** - Get a map link of the plot worlds
 * **/realname <nickname>** - See a player's real username
 * **/trade <player>** - Request to trade with a player
 * **/ignore add <player>** - Ignore a player (staff excluded)
