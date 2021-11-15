@@ -24,6 +24,7 @@
 * Hold crouch while mining an ore to quickly mine the whole vein (doesn't apply to Nether Gold Ore)
 * Hold crouch while breaking a tree with an iron axe (or better) to make the tree topple
 * Hold crouch and right click on a player to quickly request to trade with them
+* Punch an entity with a milk bucket to turn it into a baby
 * Fire ticking is off, so fire will not spread nor be put out by itself
 * Purchase a Sell Stick from the shop to be able to quickly sell the contents of containers
 * See the common entity removal list at [this link](https://github.com/JasonHorkles/Silverstone/wiki/Common-Entity-List)
