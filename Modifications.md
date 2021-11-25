@@ -7,3 +7,7 @@ Modifications which change only the look and feel of the game without modifying 
 
 ### HUDs
 Modifications which alter the look and feel of the in-game head-up display (HUD), without adding extra information which would normally be unavailable to the player. For example, HUDs adding armor and status effects, which are available to the player in their inventory screen, are permitted, while mini-maps, other player health / armor indicators, player distance / range, etc. are not.
+
+***
+
+We are not responsible for false flags in the anti-cheat due to the usage of mods. Use at your own risk.
