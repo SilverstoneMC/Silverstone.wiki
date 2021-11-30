@@ -1,5 +1,6 @@
 The following entities will be removed every 15 minutes if unnamed and in groups of 15 or more:
 ```yaml
+worlds:
   survival:
     entities:
       - ARMOR_STAND
@@ -10,7 +11,6 @@ The following entities will be removed every 15 minutes if unnamed and in groups
       - COW
       - CREEPER
       - ENDERMAN
-      - FALLING_BLOCK
       - GUARDIAN
       - PIG
       - SHEEP
@@ -28,7 +28,6 @@ The following entities will be removed every 15 minutes if unnamed and in groups
       - COW
       - CREEPER
       - ENDERMAN
-      - FALLING_BLOCK
       - PIG
       - SHEEP
       - SKELETON
@@ -42,21 +41,8 @@ The following entities will be removed every 15 minutes if unnamed and in groups
       - COW
       - CREEPER
       - ENDERMAN
-      - FALLING_BLOCK
       - PIG
       - SHEEP
       - SKELETON
       - ZOMBIE
-  plot:
-    entities:
-      - ARMOR_STAND
-      - ARROW
-      - BOAT
-      - DROPPED_ITEM
-      - FALLING_BLOCK
-      - MINECART
-      - MINECART_CHEST
-      - MINECART_FURNACE
-      - MINECART_HOPPER
-      - MINECART_TNT
 ```
