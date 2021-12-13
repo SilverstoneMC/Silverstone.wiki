@@ -15,7 +15,7 @@ Modifications which alter the look and feel of the in-game heads-up display (HUD
 * [Axolotl Bucket Fix](https://www.curseforge.com/minecraft/mc-mods/axolotl-bucket-fix)
 * [BetterF3](https://www.curseforge.com/minecraft/mc-mods/betterf3)
 * [ClickThrough](https://www.curseforge.com/minecraft/mc-mods/clickthrough)
-* [Cloth Config] (https://www.curseforge.com/minecraft/mc-mods/cloth-config)
+* [Cloth Config](https://www.curseforge.com/minecraft/mc-mods/cloth-config)
 * [CraftPresence](https://www.curseforge.com/minecraft/mc-mods/craftpresence)
 * [Dynamic FPS](https://www.curseforge.com/minecraft/mc-mods/dynamic-fps)
 * [FabricMC](https://fabricmc.net/use/installer/)
