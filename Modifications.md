@@ -10,4 +10,25 @@ Modifications which alter the look and feel of the in-game heads-up display (HUD
 
 ***
 
+## Mods we Recommend
+* [Atmosfera](https://www.curseforge.com/minecraft/mc-mods/atmosfera)
+* [Axolotl Bucket Fix](https://www.curseforge.com/minecraft/mc-mods/axolotl-bucket-fix)
+* [BetterF3](https://www.curseforge.com/minecraft/mc-mods/betterf3)
+* [ClickThrough](https://www.curseforge.com/minecraft/mc-mods/clickthrough)
+* [Cloth Config] (https://www.curseforge.com/minecraft/mc-mods/cloth-config)
+* [CraftPresence](https://www.curseforge.com/minecraft/mc-mods/craftpresence)
+* [Dynamic FPS](https://www.curseforge.com/minecraft/mc-mods/dynamic-fps)
+* [FabricMC](https://fabricmc.net/use/installer/)
+* [Fabric API](https://fabricmc.net/use/installer/)
+* [Giselbaer's Durability Viewer](https://www.curseforge.com/minecraft/mc-mods/giselbaers-durability-viewer)
+* [Mod Menu](https://www.curseforge.com/minecraft/mc-mods/modmenu)
+* [OptiFabric](https://www.curseforge.com/minecraft/mc-mods/optifabric)
+* [OptiFine](https://optifine.net/downloads)
+* [Physics Mod](https://minecraftphysicsmod.com/download)
+* [Smooth Boot](https://www.curseforge.com/minecraft/mc-mods/smooth-boot)
+* [Sound Physics Remastered](https://www.curseforge.com/minecraft/mc-mods/sound-physics-remastered)
+* [Simple Voice Chat](https://www.curseforge.com/minecraft/mc-mods/simple-voice-chat)
+
+***
+
 We are not responsible for false flags in the anti-cheat due to the usage of mods. Use at your own risk.
