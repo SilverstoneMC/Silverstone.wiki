@@ -25,6 +25,7 @@ Modifications which alter the look and feel of the in-game heads-up display (HUD
 * [Fabric](https://fabricmc.net/use/installer/)
 * [Fabric API](https://modrinth.com/mod/fabric-api)
 * [Fabric Language Kotlin](https://www.curseforge.com/minecraft/mc-mods/fabric-language-kotlin)
+* [Indium](https://modrinth.com/mod/indium)
 * [Iris](https://modrinth.com/mod/iris)
 * [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights)
 * [LazyDFU](https://modrinth.com/mod/lazydfu)
