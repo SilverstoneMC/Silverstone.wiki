@@ -4,10 +4,11 @@
 * Crouch and right click on a spawner while holding bottles to convert your XP levels into Bottles o' Enchanting
 
 ### Claims
-* **/kit claim** - Get the tools needed to claim your land! Right click with the stone hoe to claim land and with the wooden shovel to see claimed land
-* **/trust <player>** - Allow a player to build in your claim
-* **/trapped** - If you're stuck in someone's claim
-* **/gpflags setclaimflag AllowPvP** - Allow PvP in your claim
+* Earn Claim Blocks by voting for the server
+* **/claim flag <flag>** - Set flags for your claim
+* **/claim hide** - Hide your placed Claim Blocks
+* **/claim show** - Show your placed Claim Blocks
+* **/claim view** - See the boundaries of your claim
 
 ### Toggles
 * **/vm toggle** - Toggle vein miner
@@ -16,7 +17,6 @@
 * **/paytoggle** - Toggle payments
 * **/msgtoggle** - Toggle private messages
 * **/trade toggle** - Toggle trade requests
-* **/togglemusic** - Toggle music playing automatically in certain areas
 
 ### Miscellaneous Info
 * Right click with an empty hand on any stair, slab, or carpet to sit on it
@@ -27,7 +27,7 @@
 * Punch an entity with a milk bucket to turn it into a baby
 * Fire ticking is off, so fire will not spread nor be put out by itself
 * Purchase a Sell Stick from the shop to be able to quickly sell the contents of containers
-* See the common entity removal list at [this link](https://github.com/JasonHorkles/Silverstone/wiki/Common-Entity-List)
+* See the common entity removal list at [this link](https://github.com/SilverstoneMC/Silverstone/wiki/Common-Entity-List)
 * Cave Spiders, Creepers, Skeletons, Spiders, and Zombies will have a harder time seeing you while sneaking
 
 ### Miscellaneous Commands
