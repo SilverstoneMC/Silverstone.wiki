@@ -39,6 +39,8 @@ Modifications which alter the look and feel of the in-game heads-up display (HUD
 * [Sound Physics Remastered](https://www.curseforge.com/minecraft/mc-mods/sound-physics-remastered)
 * [Starlight](https://modrinth.com/mod/starlight)
 
+We recommend using [GDLauncher](https://gdevs.io/) for a faster and easier launching experience
+
 ***
 
 We are not responsible for false flags in the anti-cheat due to the usage of mods. Use at your own risk.
