@@ -32,6 +32,7 @@ Modifications which alter the look and feel of the in-game heads-up display (HUD
 * [LazyDFU](https://modrinth.com/mod/lazydfu) - Makes the game more efficiently startup
 * [Lithium](https://modrinth.com/mod/lithium) - Optimizes client performance
 * [Mod Menu](https://modrinth.com/mod/modmenu) - Allows easily customizing your mods from a menu similar to Forge's
+* [Not Enough Crashes](https://modrinth.com/mod/notenoughcrashes) - Sends you to the main menu instead of closing the game on crash
 * [Ok Zoomer](https://modrinth.com/mod/ok-zoomer) - Lets you zoom in similar to OptiFine
 * [Physics](https://minecraftphysicsmod.com/download) - Adds block/entity physics to the game
 * [Simple Voice Chat](https://www.curseforge.com/minecraft/mc-mods/simple-voice-chat) - Proximity-based voice chat
