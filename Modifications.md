@@ -15,7 +15,7 @@ Modifications which alter the look and feel of the in-game heads-up display (HUD
 * [Axolotl Bucket Fix](https://www.curseforge.com/minecraft/mc-mods/axolotl-bucket-fix) - Shows what Axolotl is in the bucket
 * [BetterF3](https://modrinth.com/mod/betterf3) - Customizable F3 menu
 * [Capes](https://modrinth.com/mod/capes) - Restore OptiFine capes, along with ones from other mods
-* [ClickThrough](https://modrinth.com/mod/clickthrough) - Click through signs and item frames if there's a container behind it
+* [ClickThrough](https://modrinth.com/mod/clickthrough) - Click through signs and item frames if there's a container behind it (note: enable `Only click through to containers` for certain things to work properly without crouching (such as clickable signs)
 * [Cloth Config API](https://www.curseforge.com/minecraft/mc-mods/cloth-config) - API required by many mods
 * [Continuity](https://modrinth.com/mod/continuity) - OptiFine-like connected textures
 * [CraftPresence](https://www.curseforge.com/minecraft/mc-mods/craftpresence) - Rich presence in Discord
