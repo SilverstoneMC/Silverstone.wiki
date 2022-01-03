@@ -9,6 +9,7 @@
 * **/claim hide** - Hide your placed Claim Blocks
 * **/claim show** - Show your placed Claim Blocks
 * **/claim view** - See the boundaries of your claim
+* **/claim unclaim** - Remove your claim
 
 ### Toggles
 * **/vm toggle** - Toggle vein miner
