@@ -1,10 +1,11 @@
 ### Spawners
 * Use silk touch while mining a spawner to collect it
 * Place similar spawners next to each other to stack them
+* Power your spawners with Redstone to disable them
 * Crouch and right click on a spawner while holding bottles to convert your XP levels into Bottles o' Enchanting
 
 ### Claims
-* Earn Claim Blocks by voting for the server
+* Earn Claim Block Points by playing on the server (temporarily disabled)
 * **/claim flag <flag>** - Set flags for your claim
 * **/claim hide** - Hide your placed Claim Blocks
 * **/claim show** - Show your placed Claim Blocks
