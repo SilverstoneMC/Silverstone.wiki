@@ -30,6 +30,7 @@
 * Fire ticking is off, so fire will not spread nor be put out by itself
 * Purchase a Sell Stick from the shop to be able to quickly sell the contents of containers
 * Crouch and right click on a bookshelf while holding bottles to convert your XP levels into Bottles o' Enchanting
+* Villagers are capped at 20 per chunk and will be removed if exceeded
 
 ### Miscellaneous Commands
 * **/tpa <player>** - Request to teleport to a player
