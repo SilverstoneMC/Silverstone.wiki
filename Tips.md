@@ -2,7 +2,7 @@
 * Use silk touch while mining a spawner to collect it
 * Place similar spawners next to each other to stack them
 * Power your spawners with Redstone to disable them
-* Crouch and right click on a spawner while holding bottles to convert your XP levels into Bottles o' Enchanting
+* Crouch and right click on a spawner to see info about it
 
 ### Claims
 * Earn Claim Block Points by playing on the server (temporarily disabled)
@@ -29,6 +29,7 @@
 * Punch an entity with a milk bucket to turn it into a baby
 * Fire ticking is off, so fire will not spread nor be put out by itself
 * Purchase a Sell Stick from the shop to be able to quickly sell the contents of containers
+* Crouch and right click on a bookshelf while holding bottles to convert your XP levels into Bottles o' Enchanting
 
 ### Miscellaneous Commands
 * **/tpa <player>** - Request to teleport to a player
