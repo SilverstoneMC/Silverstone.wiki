@@ -26,7 +26,7 @@ Modifications which alter the look and feel of the in-game heads-up display (HUD
 * [Fabric API](https://modrinth.com/mod/fabric-api) - API required by many mods
 * [Fabric Language Kotlin](https://www.curseforge.com/minecraft/mc-mods/fabric-language-kotlin) - API required by the Capes mod (among others)
 * [Indium](https://modrinth.com/mod/indium) - Rendering addon for Sodium
-* [Iris](https://modrinth.com/mod/iris) - Allows shaders with Sodium (we recommend [Complementary shaders](https://www.curseforge.com/minecraft/customization/complementary-shaders)
+* [Iris](https://modrinth.com/mod/iris) - Allows shaders with Sodium (we recommend [Complementary shaders](https://www.curseforge.com/minecraft/customization/complementary-shaders))
 * [LambdaBetterGrass](https://modrinth.com/mod/lambdabettergrass) - OptiFine-like connected grass
 * [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights) - OptiFine-like dynamic lights
 * [LazyDFU](https://modrinth.com/mod/lazydfu) - Makes the game more efficiently startup
