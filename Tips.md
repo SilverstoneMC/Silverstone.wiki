@@ -31,6 +31,7 @@
 * Purchase a Sell Stick from the shop to be able to quickly sell the contents of containers
 * Crouch and right click on a bookshelf while holding bottles to convert your XP levels into Bottles o' Enchanting
 * Villagers are capped at 20 per chunk and will be removed if exceeded
+* The Nether has a 1:1 scale with the Overworld
 
 ### Miscellaneous Commands
 * **/tpa <player>** - Request to teleport to a player
