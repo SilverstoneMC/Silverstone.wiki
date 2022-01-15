@@ -45,3 +45,5 @@
 * **/trade <player>** - Request to trade with a player
 * **/ignore add <player>** - Ignore a player (staff excluded)
 * **/fixlight** - Fix the lighting in nearby chunks
+* **/hideitemframe** - Make an Item Frame invisible
+* **/masshideitemframes** - Make multiple Item Frames invisible within 15 seconds
