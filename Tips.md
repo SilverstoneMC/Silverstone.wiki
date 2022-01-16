@@ -6,6 +6,8 @@
 
 ### Claims
 * Earn Claim Block Points by playing on the server (temporarily disabled)
+* **/claimpoints** - Redeem your claim Points
+* **/claimpoints view** - See your current Claim Points
 * **/claim flag <flag>** - Set flags for your claim
 * **/claim hide** - Hide your placed Claim Blocks
 * **/claim show** - Show your placed Claim Blocks
