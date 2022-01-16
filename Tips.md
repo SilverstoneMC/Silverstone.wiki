@@ -9,8 +9,9 @@
 * **/claim flag <flag>** - Set flags for your claim
 * **/claim hide** - Hide your placed Claim Blocks
 * **/claim show** - Show your placed Claim Blocks
-* **/claim view** - See the boundaries of your claim
 * **/claim unclaim** - Remove your claim
+* **/rg select** - See the boundaries of your claim
+* **//sel** - Hide the boundaries of your claim
 
 ### Toggles
 * **/vm toggle** - Toggle vein miner
