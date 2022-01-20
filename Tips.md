@@ -5,7 +5,7 @@
 * Crouch and right click on a spawner to see info about it
 
 ### Claims
-* Earn Claim Block Points by playing on the server (temporarily disabled)
+* Earn Claim Block Points each hour by playing on the server
 * **/claimpoints** - Redeem your claim Points
 * **/claimpoints view** - See your current Claim Points
 * **/claim flag <flag>** - Set flags for your claim
