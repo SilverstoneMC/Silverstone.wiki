@@ -14,7 +14,6 @@ Modifications which alter the look and feel of the in-game heads-up display (HUD
 * [Animatica](https://modrinth.com/mod/animatica) - Enables support for OptiFine animated textures in resource packs
 * [Axolotl Bucket Fix](https://www.curseforge.com/minecraft/mc-mods/axolotl-bucket-fix) - Shows what Axolotl is in the bucket
 * [BetterF3](https://modrinth.com/mod/betterf3) - Customizable F3 menu
-* [Capes](https://modrinth.com/mod/capes) - Restore OptiFine capes, along with ones from other mods
 * [ClickThrough](https://modrinth.com/mod/clickthrough) - Click through signs and item frames if there's a container behind it (note: enable `Only click through to containers` for certain things to work properly without crouching (such as clickable signs)
 * [Cloth Config API](https://www.curseforge.com/minecraft/mc-mods/cloth-config) - API required by many mods
 * [Continuity](https://modrinth.com/mod/continuity) - OptiFine-like connected textures
@@ -24,6 +23,7 @@ Modifications which alter the look and feel of the in-game heads-up display (HUD
 * [EntityCulling](https://www.curseforge.com/minecraft/mc-mods/entityculling) - Make entities that can't be seen not render
 * [Fabric](https://fabricmc.net/use/installer/) - Like Forge but better
 * [Fabric API](https://modrinth.com/mod/fabric-api) - API required by many mods
+* [Fabric Capes](https://modrinth.com/mod/capes) - Restore OptiFine capes, along with ones from other mods
 * [Fabric Language Kotlin](https://www.curseforge.com/minecraft/mc-mods/fabric-language-kotlin) - API required by the Capes mod (among others)
 * [Indium](https://modrinth.com/mod/indium) - Rendering addon for Sodium
 * [Iris](https://modrinth.com/mod/iris) - Allows shaders with Sodium (we recommend [Complementary shaders](https://www.curseforge.com/minecraft/customization/complementary-shaders))
