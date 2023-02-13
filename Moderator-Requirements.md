@@ -1,4 +1,0 @@
-- Total playtime of over 48 hours. Use the command `/playtime` in-game to see your total time
-- Deemed worthy by other staff members and have proven to be a good moderator (like by following all the rules and having little to no warnings)"
-- Must have Discord and be active in our server [here](https://discord.gg/VVSUEPd)
-- Must be age 15 or older
