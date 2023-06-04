@@ -1,4 +1,4 @@
-Note: Some features may only work on a specific server
+Note: Some features may only work on specific servers
 
 ### Toggles
 * **/sittoggle** - Toggle sitting on stairs/slabs/carpet when clicked
