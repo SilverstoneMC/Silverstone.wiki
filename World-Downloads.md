@@ -1,9 +1,9 @@
-## Season 1S (Dawgs 1.19.4)
+## Season 1S (Dawgs) (1.19.4)
 [Survival](https://1drv.ms/u/s!ArOS099NaR9LxPBxAgEtrLf3MrpKZQ)
 
 ---
 
-## Season 3 (Final 1.18.1)
+## Season 3 (Final) (1.18.1)
 [Survival](https://1drv.ms/u/s!ArOS099NaR9LxPQOWhOzNMcl0pCzHQ)
 
 [Creative Plots](https://1drv.ms/u/s!ArOS099NaR9LxO9dMvlDo8cnKuZ6mw)
