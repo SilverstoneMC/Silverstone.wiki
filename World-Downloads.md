@@ -21,14 +21,14 @@ In progress
 
 [Player Shops](https://1drv.ms/u/s!ArOS099NaR9LxPAnTGRtyI_L171hIw) (837 KB)
 
-## Season 1 (1.16.5)
+## Season 1B (1.16.5)
 [Survival](https://1drv.ms/u/s!ArOS099NaR9LxPcyIlMfQqM3kX8zaQ) (3.55 GB)
 
 [Creative Plots](https://1drv.ms/u/s!ArOS099NaR9LxPAiVwLfiH7W3IrATA) (33.8 MB)
 
 [Player Shops](https://1drv.ms/u/s!ArOS099NaR9LxO9cn7xiS9RiARG7EQ) (6.1 MB)
 
-## Season 0 (1.14.4)
+## Season 1A (1.14.4)
 [Survival](https://1drv.ms/u/s!ArOS099NaR9LxPA2xyKhP5hrJuEUxQ) (700 MB)
 
 [PvP Survival](https://1drv.ms/u/s!ArOS099NaR9LxPA14lR2Cw6JP5h3HQ) (718 MB)
