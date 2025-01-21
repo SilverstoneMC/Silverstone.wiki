@@ -259,6 +259,27 @@ In progress
 
 -44473 69 11345
 ![-44473 69 11345](https://github.com/user-attachments/assets/cce4ba14-adc1-40f6-8c4d-2c3f9a8afd0f)
+
+-51451 104 77715
+![-51451 104 77715](https://github.com/user-attachments/assets/21ea0ceb-a34f-4fd1-94ad-38e9285c07d5)
+
+60428 94 -11059
+![60428 94 -11059](https://github.com/user-attachments/assets/3f4acd52-c6d5-4883-8e49-c094078c0c33)
+
+87750 66 -44979
+![87750 66 -44979](https://github.com/user-attachments/assets/3d74da78-0c11-446b-bcd4-a610415c443b)
+
+-87977 89 80818
+![-87977 89 80818](https://github.com/user-attachments/assets/e5d4429e-017d-4ac7-b1f0-c5507468f558)
+
+93275 134 49343
+![93275 134 49343](https://github.com/user-attachments/assets/54a80603-598a-4a94-9391-d93813db2033)
+
+93620 70 53031
+![93620 70 53031](https://github.com/user-attachments/assets/e2fcf3d8-3b15-470a-a63a-7261989863d8)
+
+-94855 69 -48192
+![-94855 69 -48192](https://github.com/user-attachments/assets/b564ae4a-f029-4298-8478-755f2e2eee65)
 </details>
 
 [Creative Plots](https://1drv.ms/u/s!ArOS099NaR9LxPAiVwLfiH7W3IrATA) (33.8 MB)
@@ -266,8 +287,80 @@ In progress
 <summary>Photos</summary>
 <br>
 
+-18 76 60
+![-18 76 60](https://github.com/user-attachments/assets/599cf58e-85aa-4a01-982b-e3144b7ce4c5)
 
+6 75 172
+![6 75 172](https://github.com/user-attachments/assets/91e7ea40-8cf7-4295-9692-3843f718e3f7)
 
+-17 73 306
+![-17 73 306](https://github.com/user-attachments/assets/bad4428e-b02a-423d-9346-20c3b749252c)
+
+46 67 -58
+![46 67 -58](https://github.com/user-attachments/assets/be61fdf4-e790-4c84-8a08-bbdbc42dc502)
+
+-50 63 -118
+![-50 63 -118](https://github.com/user-attachments/assets/ba33b0ef-7c0f-494b-9da5-67092a3e9209)
+
+-54 131 -21
+![-54 131 -21](https://github.com/user-attachments/assets/50139f3e-0a78-4b72-b681-9ac492adff96)
+
+-65 63 -81
+![-65 63 -81](https://github.com/user-attachments/assets/4793636d-dae3-4c86-8030-01d737b39517)
+
+-66 63 112
+![-66 63 112](https://github.com/user-attachments/assets/267771ed-e02a-41cc-b7f4-d3cc6f61b8d8)
+
+-80 79 -329
+![-80 79 -329](https://github.com/user-attachments/assets/4e65a2e0-ccb3-4e35-b233-1b2c6b05dfef)
+
+86 63 -58
+![86 63 -58](https://github.com/user-attachments/assets/a5679663-8dfa-4f5d-8222-f38c1f74dfa2)
+
+-94 112 298
+![-94 112 298](https://github.com/user-attachments/assets/4915bda2-8962-4d4f-abad-cf7c5138e13b)
+
+-115 68 -164
+![-115 68 -164](https://github.com/user-attachments/assets/15070b7d-788d-4014-a62c-2936987fee52)
+
+119 63 183
+![119 63 183](https://github.com/user-attachments/assets/d246943c-39c9-41ff-88eb-48d81432a5aa)
+
+-137 71 -428
+![-137 71 -428](https://github.com/user-attachments/assets/7fdb855b-341a-4bcd-8be7-e4e97f48928d)
+
+228 85 246
+![228 85 246](https://github.com/user-attachments/assets/233938b3-0dd2-498a-8fe7-a656acd45870)
+
+-236 71 -3
+![-236 71 -3](https://github.com/user-attachments/assets/a757d228-e5a9-4ea8-a6a7-249684cc6024)
+
+-251 63 -347
+![-251 63 -347](https://github.com/user-attachments/assets/ba28daf2-bd23-4cb5-a380-20aa71eec00d)
+
+-291 131 -269
+![-291 131 -269](https://github.com/user-attachments/assets/0e91e036-a6bb-4845-a91f-ce77efa6b42d)
+
+-360 66 -409
+![-360 66 -409](https://github.com/user-attachments/assets/0af251be-8155-478f-ba65-6ec0bf21c1b0)
+
+-352 53 -413
+![-352 53 -413](https://github.com/user-attachments/assets/301ba6c3-ddb8-48d7-b94c-d173ca410285)
+
+-292 77 21
+![-292 77 21](https://github.com/user-attachments/assets/7becd821-fc02-49da-b129-bc1195a5d11e)
+
+-315 109 195
+![-315 109 195](https://github.com/user-attachments/assets/0c256bd9-1a2f-41af-82e2-4cffbb346685)
+
+358 87 167
+![358 87 167](https://github.com/user-attachments/assets/bcf24a68-edb0-47bb-89f9-5b01c3e7710f)
+
+408 63 -446
+![408 63 -446](https://github.com/user-attachments/assets/11ffb4eb-b7c7-4ca7-afb9-d30676434734)
+
+510 2 -511
+![510 2 -511](https://github.com/user-attachments/assets/55b5a384-1b5e-4c5b-8e6a-1945206a8502)
 </details>
 
 [Player Shops](https://1drv.ms/u/s!ArOS099NaR9LxO9cn7xiS9RiARG7EQ) (6.1 MB)
@@ -275,8 +368,8 @@ In progress
 <summary>Photos</summary>
 <br>
 
-
-
+-63 52 31
+![-63 52 31](https://github.com/user-attachments/assets/5af7d100-ed57-4785-b134-e995eb513f01)
 </details>
 
 ## Season 1A (1.14.4)
