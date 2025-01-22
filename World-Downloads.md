@@ -14,8 +14,47 @@ In progress
 <summary>Photos</summary>
 <br>
 
+100 72 795
+![100 72 795](https://github.com/user-attachments/assets/3cb3a350-dcde-4796-8e56-030bd750222c)
 
+-536 60 -257
+![-536 60 -257](https://github.com/user-attachments/assets/380e7692-254c-45a0-b01d-fe9e1eb8b30a)
 
+-643 113 -306
+![-643 113 -306](https://github.com/user-attachments/assets/fd9d7973-9968-4853-831e-45a6ca0352b4)
+
+-647 149 -344
+![-647 149 -344](https://github.com/user-attachments/assets/9e0e0a45-dc3c-4364-a47b-5c4c0500b5b1)
+
+-649 113 -289
+![-649 113 -289](https://github.com/user-attachments/assets/70565c3b-140b-413e-802d-8136665a7e38)
+
+-658 105 -195
+![-658 105 -195](https://github.com/user-attachments/assets/4c084206-b520-437a-8652-ee14d2ac68a1)
+
+-658 114 -286
+![-658 114 -286](https://github.com/user-attachments/assets/d22f41f2-ae86-4273-b505-0cac642aaf79)
+
+-667 113 -272
+![-667 113 -272](https://github.com/user-attachments/assets/18f50025-4bcf-49df-831d-842d70e47edb)
+
+-675 96 -276
+![-675 96 -276](https://github.com/user-attachments/assets/b0974ffc-af8b-4332-945a-fb7821c70589)
+
+-676 114 -310
+![-676 114 -310](https://github.com/user-attachments/assets/441b7f1e-ec0f-4ddc-8c5c-c6ccc27c4551)
+
+-690 99 -285
+![-690 99 -285](https://github.com/user-attachments/assets/6c929c16-5f71-467b-89df-85b790fd65cf)
+
+-694 112 -324
+![-694 112 -324](https://github.com/user-attachments/assets/cbad5d90-b350-4534-bd5f-cf163d5f7e40)
+
+-702 89 -281
+![-702 89 -281](https://github.com/user-attachments/assets/4f22cec9-2bd9-426d-b721-68142564ecbf)
+
+-718 125 -266
+![-718 125 -266](https://github.com/user-attachments/assets/51a6ab15-eccc-49c8-a3e6-ef9c31538401)
 </details>
 
 ## Season 1S (Dawgs) (1.19.4)
