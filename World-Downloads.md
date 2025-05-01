@@ -1,11 +1,89 @@
-## Season 3S
-In progress
+<!--
+## Season 4S
+Coming soon...
 <details>
 <summary>Photos</summary>
 <br>
 
 
 
+</details>
+-->
+
+## Season 3S (1.21.4)
+[Survival](https://1drv.ms/u/s!ArOS099NaR9Lzoxqp7pydk4aGVf6Yg) (507 MB)
+<details>
+<summary>Photos</summary>
+<br>
+
+2 120 -1019
+![2 120 -1019](https://github.com/user-attachments/assets/6e904c29-7bf0-4f3b-af17-db946759b2d5)
+
+75 108 -1102
+![75 108 -1102](https://github.com/user-attachments/assets/886a6a90-70c9-4449-917d-207bc1c75696)
+
+543 111 -1219
+![543 111 -1219](https://github.com/user-attachments/assets/36d53d1e-b5ce-421b-92d2-6cc15bf2e294)
+
+-583 68 -76
+![-583 68 -76](https://github.com/user-attachments/assets/f5db2a30-1747-4141-9b4a-5eed8ceba7d3)
+
+-964 62 -80
+![-964 62 -80](https://github.com/user-attachments/assets/50768f65-67cb-4b34-a483-bf38a7743073)
+
+-977 68 -67
+![-977 68 -67](https://github.com/user-attachments/assets/5e166e0a-bff0-4065-a4af-75ab9db9ec57)
+
+-1448 127 -3161
+![-1448 127 -3161](https://github.com/user-attachments/assets/b6f81362-e629-42ca-a4e3-400e934f5a26)
+
+-1462 124 -3136
+![-1462 124 -3136](https://github.com/user-attachments/assets/88414ff7-83ae-4ace-a3d9-8f7d997aa98e)
+
+-1467 63 -3038
+![-1467 63 -3038](https://github.com/user-attachments/assets/5935e887-435a-4943-96fe-fbfc18cbfcb0)
+
+-1470 114 -3155
+![-1470 114 -3155](https://github.com/user-attachments/assets/ecab83cf-5a1a-4ca4-bb86-de44520a9c88)
+
+-1476 69 -2986
+![-1476 69 -2986](https://github.com/user-attachments/assets/4d218f94-d933-4007-9e15-ad596abd0953)
+
+-1489 42 -2893
+![-1489 42 -2893](https://github.com/user-attachments/assets/c88ae6eb-efe6-4b62-b9cc-c6f47a73dd60)
+
+-1493 121 -3131
+![-1493 121 -3131](https://github.com/user-attachments/assets/fc057bcc-fe7c-4d56-a226-5ab718fc0183)
+
+-1496 80 -2913
+![-1496 80 -2913](https://github.com/user-attachments/assets/60b3a50f-3047-4c86-9c9e-c75133773c9f)
+
+-1498 65 -3017
+![-1498 65 -3017](https://github.com/user-attachments/assets/e1ef0a1f-2179-41ca-b267-ec88b1402360)
+
+-1501 65 -2980
+![-1501 65 -2980](https://github.com/user-attachments/assets/68e980b7-8421-40e0-b7a4-e609c542ec83)
+
+-1513 66 -2922
+![-1513 66 -2922](https://github.com/user-attachments/assets/4533a9ff-7d50-4ed7-8357-55c757e6be76)
+
+-1529 11 -2928
+![-1529 11 -2928](https://github.com/user-attachments/assets/63e7b9b1-6de8-4313-8761-237ed92455c5)
+
+-1529 69 -3041
+![-1529 69 -3041](https://github.com/user-attachments/assets/b83948f4-bf57-489c-ae22-418edf982907)
+
+2852 63 -1771
+![2852 63 -1771](https://github.com/user-attachments/assets/1711ae87-ec0f-46b8-a1c1-4fa0ab011e39)
+
+-3789 97 -2143
+![-3789 97 -2143](https://github.com/user-attachments/assets/35199257-fa9f-4403-a28e-f1995d3ac7a5)
+
+6534 119 -3416
+![6534 119 -3416](https://github.com/user-attachments/assets/d891c440-b85e-4ce4-9bf9-89670d3c473f)
+
+6581 116 -3237
+![6581 116 -3237](https://github.com/user-attachments/assets/3193143e-a1d5-4440-892d-cdd59ea99135)
 </details>
 
 ## Season 2S (Dawgs) (1.20.4)
