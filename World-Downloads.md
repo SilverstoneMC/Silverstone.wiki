@@ -11,7 +11,7 @@ Coming soon...
 -->
 
 ## Season 3S (1.21.4)
-[Survival](https://1drv.ms/u/s!ArOS099NaR9Lzoxqp7pydk4aGVf6Yg) (507 MB)
+[Survival](https://1drv.ms/u/s!ArOS099NaR9Lzoxqp7pydk4aGVf6Yg) (506 MB)
 <details>
 <summary>Photos</summary>
 <br>
