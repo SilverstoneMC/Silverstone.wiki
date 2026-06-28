@@ -11,7 +11,7 @@ Coming soon...
 -->
 
 ## Season 3S (1.21.4)
-[Survival](https://1drv.ms/u/s!ArOS099NaR9Lzoxqp7pydk4aGVf6Yg) (507 MB)
+[Survival](https://1drv.ms/u/c/4b1f694ddfd392b3/IQAWGb5tIaAhRIEqLGRPBSxzAW9R0trONhlfNPDs-tvh3hM) (507 MB)
 <details>
 <summary>Photos</summary>
 <br>
@@ -90,7 +90,7 @@ Coming soon...
 </details>
 
 ## Season 2S (Dawgs) (1.20.4)
-[Survival](https://1drv.ms/u/s!ArOS099NaR9Lxft2T3QueRRfOg07kQ) (109 MB)
+[Survival](https://1drv.ms/u/c/4b1f694ddfd392b3/IQDoYXUiD4-IS6bSY3uLWrO2AcQtp9ywsAi1KKNnfwZpQdU) (109 MB)
 <details>
 <summary>Photos</summary>
 <br>
@@ -139,7 +139,7 @@ Coming soon...
 </details>
 
 ## Season 1S (Dawgs) (1.19.4)
-[Survival](https://1drv.ms/u/s!ArOS099NaR9LxPBxAgEtrLf3MrpKZQ) (147 MB)
+[Survival](https://1drv.ms/u/c/4b1f694ddfd392b3/IQCqghBupeOsQIWTC_4GVeLsAYeCkMh-us7KJGyPEcrENug) (147 MB)
 <details>
 <summary>Photos</summary>
 <br>
@@ -172,7 +172,7 @@ Coming soon...
 ---
 
 ## Season 3 (Final) (1.18.1)
-[Survival](https://1drv.ms/u/s!ArOS099NaR9LxPQOWhOzNMcl0pCzHQ) (1.37 GB)
+[Survival](https://1drv.ms/u/c/4b1f694ddfd392b3/IQD28x6cZ9c_Tb5gUl4rQjBEAZFGW1P3yvZYhATfC_O0WlE) (1.37 GB)
 <details>
 <summary>Photos</summary>
 <br>
@@ -214,7 +214,7 @@ Coming soon...
 ![6252 66 2849](https://github.com/user-attachments/assets/fe0221cc-1739-4a70-a4b7-50408559442b)
 </details>
 
-[Creative Plots](https://1drv.ms/u/s!ArOS099NaR9LxO9dMvlDo8cnKuZ6mw) (48.6 MB)
+[Creative Plots](https://1drv.ms/u/c/4b1f694ddfd392b3/IQB5BulSFJc4Q7rwuIFbeSm9Af1FO26Tetc4V1-_jjgBSU0) (48.6 MB)
 <details>
 <summary>Photos</summary>
 <br>
@@ -227,7 +227,7 @@ Coming soon...
 </details>
 
 ## Season 2 (1.17.1)
-[Survival](https://1drv.ms/u/s!ArOS099NaR9LxPQMaT735FX5LyDLgQ) (1.34 GB)
+[Survival](https://1drv.ms/u/c/4b1f694ddfd392b3/IQCDBqwKq4sHT4zPsi3LFK-aASiCtsoXr_0eV4OKeNeeGcM) (1.34 GB)
 <details>
 <summary>Photos</summary>
 <br>
@@ -317,7 +317,7 @@ Coming soon...
 ![-7066 83 -5228](https://github.com/user-attachments/assets/b9230e3d-de6b-48c5-bb0d-2c1052b556af)
 </details>
 
-[Creative Plots](https://1drv.ms/u/s!ArOS099NaR9LxPAp8JTOn4bC-0Ql1A) (37 MB)
+[Creative Plots](https://1drv.ms/u/c/4b1f694ddfd392b3/IQA6w75w1wysQaADogh_Bb1gAbk0n2yHkrFaR3-HPhLvePY) (37 MB)
 <details>
 <summary>Photos</summary>
 <br>
@@ -332,7 +332,7 @@ Coming soon...
 ![-430 100 32](https://github.com/user-attachments/assets/ea1e4c2b-2b73-4dd0-bb86-4cace7c8d2eb)
 </details>
 
-[Player Shops](https://1drv.ms/u/s!ArOS099NaR9LxPAnTGRtyI_L171hIw) (837 KB)
+[Player Shops](https://1drv.ms/u/c/4b1f694ddfd392b3/IQA9FJrBzN3MTLblR4kugMA4AXPqkoB4r37B5W1X6YdQeT0) (837 KB)
 <details>
 <summary>Photos</summary>
 <br>
@@ -345,7 +345,7 @@ Coming soon...
 </details>
 
 ## Season 1B (1.16.5)
-[Survival](https://1drv.ms/u/s!ArOS099NaR9LxPcyIlMfQqM3kX8zaQ) (3.55 GB)
+[Survival](https://1drv.ms/u/c/4b1f694ddfd392b3/IQBqUk09D2odQqSdN2ro7pNkAf-m5C-Xu3R9C0pxdC_dXjs) (3.55 GB)
 <details>
 <summary>Photos</summary>
 <br>
@@ -549,7 +549,7 @@ Coming soon...
 ![-94855 69 -48192](https://github.com/user-attachments/assets/b564ae4a-f029-4298-8478-755f2e2eee65)
 </details>
 
-[Creative Plots](https://1drv.ms/u/s!ArOS099NaR9LxPAiVwLfiH7W3IrATA) (33.8 MB)
+[Creative Plots](https://1drv.ms/u/c/4b1f694ddfd392b3/IQB4tNrU_oiPSahXV5B42C_0AVpsJpmeAXyUdLMi4sujwwQ) (33.8 MB)
 <details>
 <summary>Photos</summary>
 <br>
@@ -630,7 +630,7 @@ Coming soon...
 ![510 2 -511](https://github.com/user-attachments/assets/55b5a384-1b5e-4c5b-8e6a-1945206a8502)
 </details>
 
-[Player Shops](https://1drv.ms/u/s!ArOS099NaR9LxO9cn7xiS9RiARG7EQ) (6.1 MB)
+[Player Shops](https://1drv.ms/u/c/4b1f694ddfd392b3/IQDqBFWTvZ-nT6bDLaoJeNxxAfxRmIHmMPWkjPEcUw7XWiE) (6.1 MB)
 <details>
 <summary>Photos</summary>
 <br>
@@ -640,7 +640,7 @@ Coming soon...
 </details>
 
 ## Season 1A (1.14.4)
-[Survival](https://1drv.ms/u/s!ArOS099NaR9LxPA2xyKhP5hrJuEUxQ) (700 MB)
+[Survival](https://1drv.ms/u/c/4b1f694ddfd392b3/IQDORgCba0DzR7BK9e3WtRdZAbJEvKPSslLmF2HUC_Eqz4Q) (700 MB)
 <details>
 <summary>Photos</summary>
 <br>
@@ -682,7 +682,7 @@ Coming soon...
 ![-26540 63 -24466](https://github.com/user-attachments/assets/459a12fb-c4ca-4225-abc6-e7d1555d3a60)
 </details>
 
-[PvP Survival](https://1drv.ms/u/s!ArOS099NaR9LxPA14lR2Cw6JP5h3HQ) (718 MB)
+[PvP Survival](https://1drv.ms/u/c/4b1f694ddfd392b3/IQAhv08DmjKkTq-WHqgcUQyFAZ3JRDo7IbvPrZBCjry-x_A) (718 MB)
 <details>
 <summary>Photos</summary>
 <br>
@@ -721,7 +721,7 @@ Coming soon...
 ![23754 77 12022](https://github.com/user-attachments/assets/f815b359-e839-437a-8975-5730445bbbfd)
 </details>
 
-[Creative Plots](https://1drv.ms/u/s!ArOS099NaR9LxO9ZixvKQg3Ch4BtRA) (14.9 MB)
+[Creative Plots](https://1drv.ms/u/c/4b1f694ddfd392b3/IQAf3Van2NjvQ44imzkhRY_iAZpBiCVLlmI7VSCUEII1YKE) (14.9 MB)
 <details>
 <summary>Photos</summary>
 <br>
@@ -772,7 +772,7 @@ Coming soon...
 ![223 72 185](https://github.com/user-attachments/assets/4b5710cd-2b92-42c6-9951-f0f74428c8d7)
 </details>
 
-[Farm](https://1drv.ms/u/s!ArOS099NaR9LxO9XyKEOjdqePWSc8w) (3.25 MB)
+[Farm](https://1drv.ms/u/c/4b1f694ddfd392b3/IQD0hyffxhsfSJbxsPJHYhr6Acel8USSknYmamws5pp9Zb4) (3.25 MB)
 <details>
 <summary>Photos</summary>
 <br>
